@@ -1,0 +1,5 @@
+strategy: BOFT
+boft_block_size: 8
+boft_n_butterfly_factor: 2
+target_modules: ["qkv"]
+modules_to_save: ["head"]

@@ -1,0 +1,5 @@
+strategy: LoRA
+r: 8
+lora_alpha: 8
+target_modules: ["qkv"]
+modules_to_save: ["head"]

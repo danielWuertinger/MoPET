@@ -1,0 +1,17 @@
+strategy: MoPET
+top_k: 1
+lambda: 0.05
+experts:
+  LoRA: 4
+  BOFT: 0
+dataset_list: ["BreastMNIST", "RetinaMNIST"]
+LoRA:
+  r: 8
+  lora_alpha: 8
+
+BOFT:
+  boft_block_size: 4
+  boft_n_butterfly_factor: 1
+
+FourierFT:
+  n_frequency: 1000

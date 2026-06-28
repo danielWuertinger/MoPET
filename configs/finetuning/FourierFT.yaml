@@ -1,0 +1,3 @@
+strategy: FourierFT
+target_modules: ["qkv"]
+modules_to_save: ["head"]

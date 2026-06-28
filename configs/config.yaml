@@ -1,0 +1,23 @@
+defaults:
+  - finetuning: LoRA
+  - tuning: tuning
+train:
+  optimizer:
+    type: AdamW
+  scheduler:
+    type: CosineAnnealingLR
+    T_max: 75
+  end_epochs: 75
+  patience: 10
+  batch_size: 8
+  test_freq: 4
+  wandb_mode: offline
+  resume: False
+dataset:
+  name: BreastMNIST
+  resolution: 224
+
+# name of timm model
+#architecture: vit_base_patch16_clip_224 vit_small_patch14_dinov2
+architecture: vit_base_patch16_224.dino
+seed: 73
